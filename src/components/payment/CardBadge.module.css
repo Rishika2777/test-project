@@ -1,0 +1,31 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px 10px;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  border-radius: 999px;
+  color: #fff;
+  background: #475569;
+  white-space: nowrap;
+}
+
+.md {
+  padding: 6px 14px;
+  font-size: 12px;
+}
+
+.visa {
+  background: linear-gradient(135deg, #1a1f71 0%, #2a35a0 100%);
+}
+
+.mastercard {
+  background: linear-gradient(135deg, #eb001b 0%, #f79e1b 100%);
+}
+
+.amex {
+  background: linear-gradient(135deg, #2671b9 0%, #1e90ff 100%);
+}
